@@ -1,0 +1,11 @@
+
+> admin_frontend@0.0.0 dev
+> vite
+
+
+  VITE v4.5.14  ready in 439 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://134.0.118.238:3000/
+  ➜  Network: http://10.0.0.1:3000/
+  ➜  press h to show help
